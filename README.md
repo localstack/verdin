@@ -9,6 +9,8 @@ Verdin
   <a href="https://github.com/psf/black"><img alt="Code style: black" src="https://img.shields.io/badge/code%20style-black-000000.svg"></a>
 </p>
 
+**NOTE: With the release of Tinybird's own Python SDK tinybirdco/tinybird-sdk-python, this project is now inactive. Please migrate to the official SDK.**
+
 Verdin is a [tiny bird](https://en.wikipedia.org/wiki/Verdin), and also a [Tinybird](https://tinybird.co) SDK for Python.
 
 Install
